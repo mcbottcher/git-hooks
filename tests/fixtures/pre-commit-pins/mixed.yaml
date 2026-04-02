@@ -1,0 +1,13 @@
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: abc123def456789abc123def456789abc123def4
+    hooks:
+      - id: trailing-whitespace
+  - repo: https://github.com/psf/black
+    rev: v23.12.1
+    hooks:
+      - id: black
+  - repo: https://github.com/charliermarsh/ruff-pre-commit
+    rev: main
+    hooks:
+      - id: ruff

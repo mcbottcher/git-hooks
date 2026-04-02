@@ -1,0 +1,9 @@
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: abc123def456789abc123def456789abc123def4
+    hooks:
+      - id: trailing-whitespace
+  - repo: https://github.com/psf/black
+    rev: a1b2c3d  # short SHA - still a hash
+    hooks:
+      - id: black

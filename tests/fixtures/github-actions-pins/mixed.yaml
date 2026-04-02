@@ -1,0 +1,13 @@
+name: CI
+
+on: [push]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@abc123def456789abc123def456789abc123def4
+      - uses: actions/setup-python@v5.1.0
+      - uses: ./local-action  # local actions are ignored
+      - uses: docker://alpine:3.18  # docker references are ignored
+      - uses: github/codeql-action/analyze@main

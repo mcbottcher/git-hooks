@@ -1,0 +1,18 @@
+- id: check-pre-commit-pins
+  name: Check pre-commit config pins to commit hashes
+  description: >-
+    Ensures .pre-commit-config.yaml/.yml files use commit hashes in rev: fields.
+    Tags are a security risk because they can be moved to point to different commits.
+  language: python
+  entry: check-pre-commit-pins.py
+  files: ^\.pre-commit-config\.(yaml|yml)$
+
+- id: check-github-actions-pins
+  name: Check GitHub Actions are pinned to commit hashes
+  description: >-
+    Ensures GitHub Actions workflow and action files pin actions to commit hashes
+    rather than tags or branch names, preventing supply chain attacks.
+  language: python
+  entry: check-github-actions-pins.py
+  files: ^\.github/
+  types: [yaml]
